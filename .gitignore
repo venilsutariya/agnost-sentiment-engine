@@ -1,0 +1,14 @@
+node_modules/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+.env
+.env.local
+*.log
+.DS_Store
+bun.lock
+bun.lockb
+dist/
+.vscode/
+.idea/

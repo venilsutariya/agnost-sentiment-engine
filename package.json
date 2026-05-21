@@ -1,0 +1,25 @@
+{
+  "name": "agnost-sentiment-engine",
+  "version": "0.1.0",
+  "description": "Sentiment & topic analytics engine for conversational AI agents",
+  "module": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "seed": "bun run scripts/seed.ts",
+    "reset": "bun run scripts/reset.ts",
+    "pipeline": "bun run scripts/run-pipeline.ts",
+    "test:cluster": "bun run scripts/test-clustering.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4.6.14",
+    "openai": "^4.77.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.2"
+  }
+}
